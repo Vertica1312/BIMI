@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <path d="M 59.448 9.076 A 42 42 0 1 1 40.552 9.076" fill="none" stroke="#1F3D2E" stroke-width="5" stroke-linecap="round"></path>
+  <circle cx="50.000" cy="8.000" r="2.6" fill="#C75D2C"></circle>
+  <line x1="50.000" y1="39.000" x2="50.000" y2="24.000" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="57.778" y1="42.222" x2="68.385" y2="31.615" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="61.000" y1="50.000" x2="76.000" y2="50.000" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="57.778" y1="57.778" x2="68.385" y2="68.385" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="50.000" y1="61.000" x2="50.000" y2="76.000" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="42.222" y1="57.778" x2="31.615" y2="68.385" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="39.000" y1="50.000" x2="24.000" y2="50.000" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <line x1="42.222" y1="42.222" x2="31.615" y2="31.615" stroke="#1F3D2E" stroke-width="4.2" stroke-linecap="round"></line>
+  <circle cx="50" cy="50" r="4.5" fill="#1F3D2E"></circle>
+</svg>
